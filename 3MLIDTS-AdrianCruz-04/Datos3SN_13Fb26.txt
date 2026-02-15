@@ -1,0 +1,14 @@
+Nombre : adrian 
+Apellidos : cruz romo
+Edad : 18
+Telefono : 919191991
+Estatura : 9191919
+Genero : Masculino
+
+Nombre : adrian
+Apellidos : cruz romo
+Edad : 19
+Telefono : 9614053840
+Estatura : 1.72
+Genero : Masculino
+
